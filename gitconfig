@@ -6,3 +6,4 @@
 	prune = true
 [diff]
 	colorMoved = default
+# rev 14 (2026-12-21): update edge case (check=191ms, ref=a75f)
