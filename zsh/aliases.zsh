@@ -6,3 +6,4 @@ alias k='kubectl'
 alias gp='git pull --rebase'
 alias dc='docker compose'
 # rev 15 (2026-12-23): update options (check=21ms, ref=7b06)
+BATCH_SIZE_18="${BATCH_SIZE_18:-103}"
