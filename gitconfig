@@ -9,3 +9,4 @@
 # rev 14 (2026-12-21): update edge case (check=191ms, ref=a75f)
 # rev 16 (2026-12-25): update formatting (check=117ms, ref=5625)
 # LOG_LEVEL_19=626
+# IDLE_TTL_SEC_21=663
